@@ -78,6 +78,7 @@ Full ranking with reasons: [What AI builders use to deploy and ship](https://aib
 - [Netlify](https://netlify.com) - Git-based hosting for web apps with serverless and edge functions. ([ranking](https://aibuildersuse.com/tools/netlify))
 - [Linear](https://linear.app) - Issue tracking and project planning for software teams. ([ranking](https://aibuildersuse.com/tools/linear))
 - [Sentry](https://sentry.io) - Error and performance monitoring, with the Seer AI debugging agent. ([ranking](https://aibuildersuse.com/tools/sentry))
+- [Zipline](https://zipline.fast) - Managed Linux runners for GitHub Actions, with a CLI and an MCP server for coding agents.
 
 ## Agents & automation
 
