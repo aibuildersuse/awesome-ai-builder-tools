@@ -122,6 +122,7 @@ Full ranking with reasons: [What AI builders use for AI video](https://aibuilder
 - [Kling AI](https://klingai.com) - Kuaishou's AI video and image generator. ([ranking](https://aibuildersuse.com/tools/kling))
 - [Luma](https://lumalabs.ai) - Dream Machine AI video and image generation. ([ranking](https://aibuildersuse.com/tools/luma))
 - [Pika](https://pika.art) - Credit-based AI video and image generation. ([ranking](https://aibuildersuse.com/tools/pika))
+- [GenPlenty](https://genplenty.com/) - Generates video from a still image and a motion prompt, with a credit estimate before rendering.
 
 ## Related
 
